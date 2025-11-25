@@ -1,0 +1,20 @@
+{
+  "name": "cordova-plugin-vpn-detection",
+  "version": "1.0.0",
+  "description": "Cordova plugin to detect VPN on Android",
+  "cordova": {
+    "id": "cordova-plugin-vpn-detection",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "vpn",
+    "android",
+    "security",
+    "plugin"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

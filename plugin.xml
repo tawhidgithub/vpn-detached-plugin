@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-vpn-detection" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>VPNDetection</name>
+  
+  <js-module src="www/VPNDetection.js" name="VPNDetection">
+    <clobbers target="cordova.plugins.vpnDetection" />
+  </js-module>
+
+  <platform name="android">
+    <config-file target="res/xml/config.xml" parent="/*">
+      <feature name="VPNDetection">
+        <param name="android-package" value="cordova.plugin.vpn.detection.VPNDetection" />
+      </feature>
+    </config-file>
+    
+    <config-file target="AndroidManifest.xml" parent="/*">
+      <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    </config-file>
+    
+    <source-file src="src/android/cordova/plugin/vpn/detection/VPNDetection.java" 
+                 target-dir="src/cordova/plugin/vpn/detection" />
+  </platform>
+</plugin>
